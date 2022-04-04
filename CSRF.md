@@ -38,15 +38,11 @@ _In the previous section, you added a post successfully but it's necessary to ch
 
 5. Select two checkboxes, Write "title" and "description" on the **KEY** Fields, write whatever you want on the **VALUE** fields, and click on the "Send" button.
 
-<a href="https://ibb.co/fvvfM3D"><img src="https://i.ibb.co/WttZnrV/csrf4.png" alt="csrf4" border="0"></a>
+<a href="https://ibb.co/NYLZpVv"><img src="https://i.ibb.co/9Yqs28D/Untitled-Diagram-drawio.png" alt="Untitled-Diagram-drawio" border="0"></a>
 
-7. Write "title" and "description" on the **Name** Fields, write whatever you want on the **Value** fields, and close the editor.
+6. You'll see a status code **200:OK**, which means the HTTP request was accepted
 
-<a href="https://ibb.co/s3C1rv2"><img src="https://i.ibb.co/88bxVD0/ffjf.jpg" alt="ffjf" border="0"></a>
-
-8. Click on the icon to send an HTTP request.
-
-<a href="https://ibb.co/wYwbwws"><img src="https://i.ibb.co/DL8688p/htthh.jpg" alt="htthh" border="0"></a>
+<a href="https://ibb.co/bzV61k8"><img src="https://i.ibb.co/cD9yJj7/csrf5.png" alt="csrf5" border="0"></a>
 
 ## Checking HTTP request
 
