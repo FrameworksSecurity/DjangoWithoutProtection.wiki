@@ -40,11 +40,11 @@ _1. Go to http://127.0.0.1/phpmyadmin/ (If the session was closed by inactivity 
 
 _1a. Expand "**blog.**"_
 
-_1b. Expand "**blog_laravel.**"_
+_1b. Expand "**blog_django.**"_
 
-_1c. Click on "**posts.**"_
+_1c. Click on "**blog_post.**"_
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/7zFvk37/xss4.jpg" alt="xss4" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Xj1zKNT/xss2.png" alt="xss2" border="0"></a>
 
 _You can check that script was saved, which means the "**Stored XSS**" attack was successful. **So you need to delete that data in the Database.**_
 
