@@ -52,7 +52,7 @@ _2. Finally, click on **Delete.**_
 
 <a href="https://ibb.co/hX9khx1"><img src="https://i.ibb.co/dbMS1sJ/xss5.jpg" alt="xss5" border="0"></a>
 
-Note: If you want to protect against this vulnerability, you must follow this wiki: [Protecion xss](https://github.com/FrameworksSecurity/DjangoWithProtection/wiki/XSS)
+Note: If you want to protect against this vulnerability, you must follow this wiki: [Protection xss](https://github.com/FrameworksSecurity/DjangoWithProtection/wiki/XSS)
 
 ## XSS Vulnerability
 
