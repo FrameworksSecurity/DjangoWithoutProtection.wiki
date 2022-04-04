@@ -68,10 +68,14 @@ _2c. Click on "**blog_post.**"_
 
 ## CSRF Vulnerability 
 
-Laravel protects automatically from this type of attack by using **@csrf** in the project's views, to make use of that just put _**@csrf**_ in the place you want to make use of that protection (in this case, the view named "**list.blade.php, line 44 - [resources -> views -> post ->list.blade.php](https://github.com/FrameworksSecurity/LaravelWithoutProtection/blob/master/resources/views/post/list.blade.php)**"). 
+Django protects automatically from this type of attack by using **csrf_token** in the project's views, to make use of that just put _**{% csrf_token %}**_ in the place you want to make use of that protection (in this case, the view named "**list.html, line 37- [blog-> views -> post ->list.html](https://github.com/FrameworksSecurity/DjangoWithoutProtection/blob/master/blog/views/post/list.html)**"). 
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/FVDbCXf/csrfprot2-JPG.png" alt="csrfprot2-JPG" border="0"></a>
+<a href="https://ibb.co/R7371VX"><img src="https://i.ibb.co/hCBCktG/csrfvul3.png" alt="csrfvul3" border="0"></a>
 
-To disable this protection, you just go to "[app -> Http -> Kernel.php](https://github.com/FrameworksSecurity/LaravelWithoutProtection/blob/master/app/Http/Kernel.php)" and remove or comment the line 38 which has `\App\Http\Middleware\VerifyCsrfToken::class,`.
+To disable this protection to the entire project, you just go to "[blog_mvc_django-> settings.php](https://github.com/FrameworksSecurity/DjangoWithoutProtection/blob/master/blog_mvc_django/settings.py)" and remove or comment the line 48 which has ` # "django.middleware.csrf.CsrfViewMiddleware",`.
 
-<a href="https://ibb.co/Ss5BBxC"><img src="https://i.ibb.co/C1mQQtG/vscodekernel1.jpg" alt="vscodekernel1" border="0"></a>
+<a href="https://ibb.co/Vxt6HRj"><img src="https://i.ibb.co/KDXnNd0/csrfvul1.png" alt="csrfvul1" border="0"></a>
+
+To disable this protection to just a view, you just need import `from django.views.decorators.csrf import csrf_exempt` (Line 4) and add **@csrf_exempt** to the function **"save"** (Line 25)
+
+<a href="https://ibb.co/bW0g10D"><img src="https://i.ibb.co/tmGMBGF/csrfeee.png" alt="csrfeee" border="0"></a>
