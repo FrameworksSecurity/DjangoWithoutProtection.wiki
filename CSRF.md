@@ -46,7 +46,7 @@ _In the previous section, you added a post successfully but it's necessary to ch
 
 ## Checking HTTP request
 
-1. After Sending the request, go back to http://127.0.0.1:8000/posts. 
+1. After sending the request, go back to http://127.0.0.1:8000/posts. 
 
 <a href="https://ibb.co/KW8CR2H"><img src="https://i.ibb.co/2dpXmvB/pruebahacked.jpg" alt="pruebahacked" border="0"></a>
 
