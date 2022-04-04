@@ -56,6 +56,6 @@ Note: Si tu quieres eliminar esta vulnerabilidad de manera permanente, debes act
 
 ## XSS Vulnerability
 
-Laravel supplies a security metric to protect against XSS attacks which are double brackets **"{{ }}"** _(which is very common on Laravel projects as [Blade Templates](https://laravel.com/docs/9.x/blade))_, to disable this protection you just need to use other symbols as **"{!! !!}"** at lines 14 and 18 where you're going to display the information, you can check it on [resources -> views-> post-> list.blade.php](https://github.com/FrameworksSecurity/LaravelWithoutProtection/blob/master/resources/views/post/list.blade.php).
+Django supplies a security metric to protect against XSS attacks which are double brackets **"{{ }}"** _(which is very common on Laravel projects as [Blade Templates](https://laravel.com/docs/9.x/blade))_, to disable this protection you just need to use other symbols as **"{!! !!}"** at lines 14 and 18 where you're going to display the information, you can check it on [resources -> views-> post-> list.blade.php](https://github.com/FrameworksSecurity/LaravelWithoutProtection/blob/master/resources/views/post/list.blade.php).
 
-<a href="https://ibb.co/YXDxCqn"><img src="https://i.ibb.co/yphr9bv/Captura-Not-Secure.png" alt="Captura-Not-Secure" border="0"></a>
+<a href="https://ibb.co/Tgfc5Mp"><img src="https://i.ibb.co/9rDnjHz/xss3.png" alt="xss3" border="0"></a>
