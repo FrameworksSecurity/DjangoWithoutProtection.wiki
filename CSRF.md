@@ -56,11 +56,11 @@ _As you can see, the data was saved, which indicates you were able to send infor
 
 _2a. Expand "**blog.**"_
 
-_2b. Expand "**blog_laravel.**"_
+_2b. Expand "**blog_django.**"_
 
-_2c. Click on "**posts.**"_
+_2c. Click on "**blog_post.**"_
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/7zFvk37/xss4.jpg" alt="xss4" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Xj1zKNT/xss2.png" alt="xss2" border="0"></a>
 
 <a href="https://ibb.co/fGWF18F"><img src="https://i.ibb.co/x8bLCmL/pruebahacked2.jpg" alt="pruebahacked2" border="0"></a>
 
