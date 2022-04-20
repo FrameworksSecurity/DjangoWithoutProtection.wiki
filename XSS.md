@@ -56,6 +56,6 @@ Note: If you want to protect against this vulnerability, you must follow this wi
 
 ## XSS Vulnerability
 
-Django supplies a security metric to protect against XSS attacks which are double brackets **"{{ }}"**, to disable this protection you just need to add **"| safe"** at lines 14 and 18 where you're going to display the information because this is going to execute the script itself, you can check it on [resources -> views-> post-> list.blade.php](https://github.com/FrameworksSecurity/LaravelWithoutProtection/blob/master/resources/views/post/list.blade.php).
+Django supplies a security metric to protect against XSS attacks which are double brackets **"{{ }}"**, to disable this protection you just need to add **"| safe"** on lines 15 and 18 where you're going to display the information because this is going to execute the script itself, you can check it on [resources -> views-> post-> list.blade.php](https://github.com/FrameworksSecurity/LaravelWithoutProtection/blob/master/resources/views/post/list.blade.php).
 
-<a href="https://ibb.co/Tgfc5Mp"><img src="https://i.ibb.co/9rDnjHz/xss3.png" alt="xss3" border="0"></a>
+<a href="https://ibb.co/wNcpjDm"><img src="https://i.ibb.co/rGd5Nnr/djang.png" alt="djang" border="0"></a>
