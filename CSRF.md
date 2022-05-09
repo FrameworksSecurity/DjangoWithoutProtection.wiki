@@ -10,7 +10,7 @@ _In this section, you will learn how to make an unauthorized POST petition from 
 
 <a href="https://ibb.co/MGf5q8D"><img src="https://i.ibb.co/D8Yg3GD/xss1.png" alt="xss1" border="0"></a>
 
-4. Write whatever you want (Post Title and Post Description fields are both required) and click on "Submit".
+4. Write whatever you want (Both post title and post description fields are both required) and click on "Submit".
 
 <a href="https://ibb.co/wSY1h0F"><img src="https://i.ibb.co/dP7y4Ww/ccc11.jpg" alt="ccc11" border="0"></a>
 
