@@ -12,7 +12,7 @@ _In this section, you're going to learn how to hack the posts application (MVCBl
 
 4. You'll see a simple form, write whatever you want on Title Field, and copy the following code on Description Field:
 
-`<script>alert('Hi, Lack of Security');</script>`
+`<script>alert(''Hi, Lack of Security'');</script>`
 
 _This script will execute a Pop-Up with the message "**Hi, Lack of Security.**"_
 
