@@ -72,6 +72,6 @@ Django protects automatically from this type of attack by using **csrf_token** i
 
 <a href="https://ibb.co/R7371VX"><img src="https://i.ibb.co/hCBCktG/csrfvul3.png" alt="csrfvul3" border="0"></a>
 
-To disable this protection to the entire project, you just go to "[blog_mvc_django-> settings.py](https://github.com/FrameworksSecurity/DjangoWithoutProtection/blob/master/blog_mvc_django/settings.py)" and remove or comment the line 48 which has ` # "django.middleware.csrf.CsrfViewMiddleware",`.
+To disable this protection to the entire project, you just go to "[blog_mvc_django-> settings.py](https://github.com/FrameworksSecurity/DjangoWithoutProtection/blob/master/blog_mvc_django/settings.py)" and remove or comment the line 48 which has ` "django.middleware.csrf.CsrfViewMiddleware",`.
 
 <a href="https://ibb.co/Vxt6HRj"><img src="https://i.ibb.co/KDXnNd0/csrfvul1.png" alt="csrfvul1" border="0"></a>
