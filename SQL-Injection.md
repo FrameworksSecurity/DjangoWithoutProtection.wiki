@@ -52,6 +52,6 @@ _Now you have fixed the problem with the table name, check the database "**blog_
 
 ## SQL Injection Vulnerability
 
-Django offers DTL when it comes to Database management. In this case, we used a library named _mysql.connector_, established a Database Connection, and used the method _cursor.execute()_ to save data. you can check it on [blog-> Controllers-> PostController.py-> (Lines 6, 28, 29, 35 and 36)](https://github.com/FrameworksSecurity/DjangoWithoutProtection/blob/master/blog/Controllers/PostController.py).
+Django offers DTL when it comes to Database management. In this case, we used a library named _mysql.connector_, established a Database Connection, and used the method _cursor.execute()_ to save data and added a feature _multi=True_ in that method. you can check it on [blog-> Controllers-> PostController.py-> (Lines 6, 28, 29, 35 and 36)](https://github.com/FrameworksSecurity/DjangoWithoutProtection/blob/master/blog/Controllers/PostController.py).
 
 <a href="https://ibb.co/HKz5QpK"><img src="https://i.ibb.co/7SWsFNS/Django-5-unprotectedpng.png" alt="Django-5-unprotectedpng" border="0"></a>
